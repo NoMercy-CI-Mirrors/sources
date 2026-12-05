@@ -2,6 +2,8 @@
 
 Every source the [NoMercy FFmpeg](https://github.com/NoMercy-Entertainment/nomercy-ffmpeg) build downloads. Each source is one release here, and the build uses a file only if its SHA-256 is the one written in the build file. The release notes of each say where the file came from and when.
 
+The four NoMercy sources (`ffmpeg-beatdetect`, `ffmpeg-keydetect`, `ffmpeg-stemsplit`, `omnidrive`) are the exception: the build takes their newest release, so its files hold no SHA-256 for them; the release here is put up when one of them is released.
+
 How a new version gets here: `tools/mirror-sources/README.md` in the NoMercy FFmpeg repository.
 
 ## Git sources
@@ -73,6 +75,7 @@ How a new version gets here: `tools/mirror-sources/README.md` in the NoMercy FFm
 | libxscrnsaver-1.2.5 | <https://github.com/NoMercy-CI-Mirrors/libxscrnsaver.git> | `60c957ba8a72` | `c561f9747bd3b2c89ec52696320723e07c508362d71e482ce88f105f0b32a8c0` |
 | libxtrans-1.6.0 | <https://github.com/NoMercy-CI-Mirrors/libxtrans.git> | `cf05ba4a10c9` | `222ce8bb3a1430962a4e9255f23ff777e5c75cb7f859902af338e4ab3ad908a9` |
 | libxxf86vm-1.1.7 | <https://github.com/NoMercy-CI-Mirrors/libxxf86vm.git> | `7f200bf00e3e` | `7d7981ee5a03e67930741f7d7b643cc68ead8d10d41202a61afb3e48d150426d` |
+| omnidrive-0.1.0 | <https://forgejo.phillippepelzer.me/FiLL/omnidrive.git> | `53d2a96a1c75` | `747f85f95b597f516081c5d317bb24f3a43257c7d9059efcbc5160730d70ade4` |
 | openapv-1.1.3.0 | <https://github.com/AcademySoftwareFoundation/openapv.git> | `b4ff69856b4c` | `0b4f71b6a9662fa737df2fd84ffdb1ec45ca69a20552f815dd2e5a99887dcae1` |
 | openblas-0.3.34 | <https://github.com/OpenMathLib/OpenBLAS> | `e0166008be8e` | `86a54975024ad77cd40abfe17cb8ae7c4b43a28cba4f021f9d91cce49a1cc72d` |
 | opencl-headers-30bc20a8e904 | <https://github.com/KhronosGroup/OpenCL-Headers.git> | `30bc20a8e904` | `5466af39afbedf5f0215c33d12dc438e12de053f69da2ca822cc37187bba7679` |
@@ -115,6 +118,10 @@ Unmodified files, under their original names.
 | ffmpeg-9.0 | ffmpeg-9.0.tar.bz2 | <https://ffmpeg.org/releases/ffmpeg-9.0.tar.bz2> | `ce84a9d01766eacd271bef8fa6447593ccc691801b48ac4e7b9dc90a9483a422` |
 | ffmpeg-9.0.2 | ffmpeg-9.0.2.tar.bz2 | <https://ffmpeg.org/releases/ffmpeg-9.0.2.tar.bz2> | `ee80a25a5621df84498cef46917be87eab3b4f01951e85c2c7cbe5c94914ee70` |
 | ffmpeg-9.1 | ffmpeg-9.1.tar.bz2 | <https://ffmpeg.org/releases/ffmpeg-9.1.tar.bz2> | `1ba978f21a9cdf3506a98afb6b410f62c42a7225b08952ff437204156dfe7bef` |
+| ffmpeg-beatdetect-1.5.0 | af_beatdetect.c | <https://forgejo.phillippepelzer.me/FiLL/ffmpeg-beatdetect/src/tag/v1.5.0/src/af_beatdetect.c> | `2df9d40ff14a21fe2a978135fb6a6bccb6bbb2bea60543aec7ee13badea9fb08` |
+| ffmpeg-keydetect-1.6.0 | af_keydetect.c | <https://forgejo.phillippepelzer.me/FiLL/ffmpeg-keydetect/src/tag/v1.6.0/src/af_keydetect.c> | `c845ef45071f2e1a9df8d6aa9ebdff43da8d0675c05a6e73ecc2f4188f015fb5` |
+| ffmpeg-stemsplit-2.0.2 | af_stemsplit.c | <https://forgejo.phillippepelzer.me/FiLL/ffmpeg-stemsplit/src/tag/v2.0.2> | `3b16213becfdd3a37ba3175bdba71567f5bf4406e682eee079920ff58fd570d7` |
+| ffmpeg-stemsplit-2.0.2 | ffmpeg-stemsplit-71f9dbb.tar.gz | <https://forgejo.phillippepelzer.me/FiLL/ffmpeg-stemsplit/src/tag/v2.0.2> | `d5625c3ee9e5ee711e719d6078a06d1cbf8f8e337453652e2f725cd2d0e764db` |
 | fftw-3.3.11 | fftw-3.3.11.tar.gz | <http://www.fftw.org/fftw-3.3.11.tar.gz> | `5630c24cdeb33b131612f7eb4b1a9934234754f9f388ff8617458d0be6f239a1` |
 | freebsd-base-14.3 | base.txz | <https://archive.freebsd.org/old-releases/amd64/14.3-RELEASE/base.txz> | `e38b5cf756d60086a6c2f736eff19cc7685f7e2313e31d14342fc8df57200a92` |
 | freetype-2.14.3 | freetype-2.14.3.tar.gz | <https://download.savannah.gnu.org/releases/freetype/freetype-2.14.3.tar.gz> | `e61b31ab26358b946e767ed7eb7f4bb2e507da1cfefeb7a8861ace7fd5c899a1` |
@@ -138,4 +145,5 @@ Unmodified files, under their original names.
 | mingw-w64-headers-14.0.0 | d3d12.h | <https://raw.githubusercontent.com/mingw-w64/mingw-w64/v14.0.0/mingw-w64-headers/include/d3d12.h> | `b61aa7cad7c32ac5daec56d0e82286dcd6f8d7ecdac85665a98b1c8684b22253` |
 | mingw-w64-headers-14.0.0 | d3d12video.h | <https://raw.githubusercontent.com/mingw-w64/mingw-w64/v14.0.0/mingw-w64-headers/include/d3d12video.h> | `59083942d46ec52397cc27ce2d5b199fc847f947a4c340fbae4b641f2da58621` |
 | openssl-4.0.4 | openssl-4.0.4.tar.gz | <https://github.com/openssl/openssl/releases/download/openssl-4.0.4/openssl-4.0.4.tar.gz> | `88224ea8adb1e1802465e2c9095decc7ab8b44b55b9bcf734745bfc2acfa4cd2` |
+| stemsplit-tiny-models-1.1.0 | stemsplit-tiny-models-v1.1.0.tar.xz | <https://forgejo.phillippepelzer.me/FiLL/ffmpeg-stemsplit/releases/download/v1.1.0/stemsplit-tiny-models-v1.1.0.tar.xz> | `7b04652c855296e7d428ad5a130cf842e4da90eb16d2246fc7393284c42ea235` |
 | xvidcore-1.3.7 | xvidcore-1.3.7.tar.gz | <https://downloads.xvid.com/downloads/xvidcore-1.3.7.tar.gz> | `abbdcbd39555691dd1c9b4d08f0a031376a3b211652c0d8b3b8aa9be1303ce2d` |
