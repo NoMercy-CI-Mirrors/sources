@@ -85,6 +85,8 @@ How a new version gets here: `tools/mirror-sources/README.md` in the NoMercy FFm
 | osxcross-ce3a5af97ea1 | <https://github.com/tpoechtrager/osxcross.git> | `ce3a5af97ea1` | `e011ae57a94b7f36569f7e3f4adf57d2f16b593cc94b6e434784519d5643dfea` |
 | pango-1.58.2 | <https://github.com/NoMercy-CI-Mirrors/pango.git> | `d360f14004e4` | `1e18254b1e56004fbfbdf554aa01dfd0f9be8eb12c79bc32afc9034938027a15` |
 | pango-1.58.2-darwin | <https://github.com/NoMercy-CI-Mirrors/pango.git> | `d360f14004e4` | `d819eae9edf5256b7150a7139fe1bc7ed5503d4e937de381fc7e0f8238b63c81` |
+| pango-1.58.3 | <https://github.com/NoMercy-CI-Mirrors/pango.git> | `61c582cf16f8` | `9e08bfad6333ecad3e33fc07a606e05052f3ffd854350bbb3e5bd4559be7a4d6` |
+| pango-1.58.3-darwin | <https://github.com/NoMercy-CI-Mirrors/pango.git> | `61c582cf16f8` | `8443c529422b094df73f291c0455608b6bfc9999e4e492766d017930e1f94e8b` |
 | pcre2-10.49 | <https://github.com/PCRE2Project/pcre2.git> | `6f9d7c137326` | `c957836f27db18fabdf0b9179f181407cfb955808c3d4f32c8e5e3b6a3ddd5af` |
 | pcre2-10.49-darwin | <https://github.com/PCRE2Project/pcre2.git> | `6f9d7c137326` | `b6cb4b37a9184202dc365eea3b3f73a1d0e80b8539086450d705d93a7881b08d` |
 | pixman-0.46.4 | <https://github.com/NoMercy-CI-Mirrors/pixman.git> | `9cc163c9da0f` | `a69fe612f71e1d1af2d87b04b09a3ff4490706ec7e67e69bbef6b8f7baf45877` |
@@ -93,11 +95,13 @@ How a new version gets here: `tools/mirror-sources/README.md` in the NoMercy FFm
 | rubberband-4.0.0 | <https://github.com/breakfastquay/rubberband.git> | `1d95888bec3a` | `4eb83e873efa78cb59856ecd47095b0819687b916f2d7cdba56a4e2476e38d32` |
 | sdl2-2.32.10 | <https://github.com/libsdl-org/SDL.git> | `5d249570393f` | `a027cd2738dbb70b4d0f090fcadf649ed222dcdb0ad4c7df69d8b1879b45fe04` |
 | shaderc-2026.4 | <https://github.com/google/shaderc.git> | `b64fd42c4a2a` | `a5700c2e2361ba7a55ef5212b938576c30cd2d92c66f65e6f5c3e6e655c7eca1` |
+| shaderc-2026.5-19dcc644e314 | <https://github.com/google/shaderc.git> | `19dcc644e314` | `c1bc4871296c3705c9d90b154d7bcea012d3c2d61561cfa6bccf7c9797c3a880` |
 | snappy-1.3.1 | <https://github.com/google/snappy.git> | `9c28114a3886` | `a6ff63bd20e58987bc813ec8c717dcbb0fc82afc261dfa3f4b0b7532fced2654` |
 | soxr-0.1.3 | <https://github.com/chirlu/soxr.git> | `945b592b7047` | `383f5d2e0aec830530a3add1c650c4d2a6537b04e091ece29996b1df9f3846ec` |
 | spirv-cross-f11ba9f0b21b | <https://github.com/KhronosGroup/SPIRV-Cross.git> | `f11ba9f0b21b` | `255152fba7df8210b5740893acc0cf1f867c438da1cdcc8ae0ab08c5d174a240` |
 | twolame-0.4.0 | <https://github.com/njh/twolame.git> | `bec406999647` | `036a87e3ba14e06790eee1036be427bc294839c53dfe3090ca474e54390b4d10` |
 | vulkan-headers-1.4.369 | <https://github.com/KhronosGroup/Vulkan-Headers.git> | `d277a0a3cda9` | `52f17fcae9f1db668bd45318e10c59c181365809da8d8cc7cca67381ffa81885` |
+| vulkan-headers-1.4.370 | <https://github.com/KhronosGroup/Vulkan-Headers.git> | `ca4ece439712` | `9bda11840c629608387b9fd544b199557411a11282467013bd2bdc3d1b966ef1` |
 | whisper.cpp-1.9.6 | <https://github.com/ggml-org/whisper.cpp.git> | `96ec4d9823e9` | `7d180f0a20b085de4a39394441c8dee10bc68df648240576e424106f92b9fdea` |
 | x264-stable-b35605ace3dd | <https://github.com/NoMercy-CI-Mirrors/x264.git> | `b35605ace3dd` | `c0302bebe128cc7c8db5b81918372e8192f7c6828e6a59689f5a8239885e5591` |
 | x265-4.2 | <https://github.com/NoMercy-CI-Mirrors/x265_git.git> | `e444744c0397` | `ad0786df9f8bb04db0a619a4dca63974ad5c3354d51ce218e2b228b17537b977` |
@@ -119,6 +123,7 @@ Unmodified files, under their original names.
 | ffmpeg-9.0.2 | ffmpeg-9.0.2.tar.bz2 | <https://ffmpeg.org/releases/ffmpeg-9.0.2.tar.bz2> | `ee80a25a5621df84498cef46917be87eab3b4f01951e85c2c7cbe5c94914ee70` |
 | ffmpeg-9.1 | ffmpeg-9.1.tar.bz2 | <https://ffmpeg.org/releases/ffmpeg-9.1.tar.bz2> | `1ba978f21a9cdf3506a98afb6b410f62c42a7225b08952ff437204156dfe7bef` |
 | ffmpeg-beatdetect-1.5.0 | af_beatdetect.c | <https://forgejo.phillippepelzer.me/FiLL/ffmpeg-beatdetect/src/tag/v1.5.0/src/af_beatdetect.c> | `2df9d40ff14a21fe2a978135fb6a6bccb6bbb2bea60543aec7ee13badea9fb08` |
+| ffmpeg-beatdetect-1.6.0 | af_beatdetect.c | <https://forgejo.phillippepelzer.me/FiLL/ffmpeg-beatdetect/src/tag/v1.6.0/src/af_beatdetect.c> | `a36bd4edfb13261552cbe8f4d62e7c71488066a8573fbae4c635db736a1a266d` |
 | ffmpeg-keydetect-1.6.0 | af_keydetect.c | <https://forgejo.phillippepelzer.me/FiLL/ffmpeg-keydetect/src/tag/v1.6.0/src/af_keydetect.c> | `c845ef45071f2e1a9df8d6aa9ebdff43da8d0675c05a6e73ecc2f4188f015fb5` |
 | ffmpeg-stemsplit-2.0.2 | af_stemsplit.c | <https://forgejo.phillippepelzer.me/FiLL/ffmpeg-stemsplit/src/tag/v2.0.2> | `3b16213becfdd3a37ba3175bdba71567f5bf4406e682eee079920ff58fd570d7` |
 | ffmpeg-stemsplit-2.0.2 | ffmpeg-stemsplit-71f9dbb.tar.gz | <https://forgejo.phillippepelzer.me/FiLL/ffmpeg-stemsplit/src/tag/v2.0.2> | `d5625c3ee9e5ee711e719d6078a06d1cbf8f8e337453652e2f725cd2d0e764db` |
@@ -136,12 +141,14 @@ Unmodified files, under their original names.
 | lame-4.0 | lame-4.0.tar.gz | <https://downloads.sourceforge.net/project/lame/lame/4.0/lame-4.0.tar.gz> | `3df5124d5ad3a98312ffd7ba6a9b36230e4f8a3e66d3ce0f425e336c32d216eb` |
 | libcddb-1.3.2 | libcddb-1.3.2.tar.gz | <https://sourceforge.net/projects/libcddb/files/libcddb/1.3.2/libcddb-1.3.2.tar.gz/download> | `68e9b53918b9bea727fb2db78936526671c039dcd7396cb82ecd6854e866048c` |
 | libffi-3.8.2 | libffi-3.8.2.tar.gz | <https://github.com/libffi/libffi/releases/download/v3.8.2/libffi-3.8.2.tar.gz> | `a699fda2b090c4b46cb79cf60c4dacfce480eb05742c0de66acf3af174a47f92` |
+| libffi-3.8.3 | libffi-3.8.3.tar.gz | <https://github.com/libffi/libffi/releases/download/v3.8.3/libffi-3.8.3.tar.gz> | `ec4eced49619165c5a18a66b00a0a501250e74eb1b0e7b6547c8beabf95a98e2` |
 | libiconv-1.19 | libiconv-1.19.tar.gz | <https://ftp.gnu.org/gnu/libiconv/libiconv-1.19.tar.gz> | `88dd96a8c0464eca144fc791ae60cd31cd8ee78321e67397e25fc095c4a19aa6` |
 | libiconv-1.19.1 | libiconv-1.19.1.tar.gz | <https://ftp.gnu.org/gnu/libiconv/libiconv-1.19.1.tar.gz> | `9a06844846d664d7122161700c10a64480d7c7bcead3091925a785b38c91edab` |
 | libpng-1.6.47 | libpng-1.6.47.tar.gz | <https://download.sourceforge.net/libpng/libpng-1.6.47.tar.gz> | `084115c62fe023e3d88cd78764a4d8e89763985ee4b4a085825f7a00d85eafbb` |
 | libpng-1.6.59 | libpng-1.6.59.tar.gz | <https://download.sourceforge.net/libpng/libpng-1.6.59.tar.gz> | `86a3e4b501f7f50e392c4e456ea158893e9a595b1c63eb88c7bb9f6cf8772dad` |
 | libwebp-1.6.0 | libwebp-1.6.0.tar.gz | <https://storage.googleapis.com/downloads.webmproject.org/releases/webp/libwebp-1.6.0.tar.gz> | `e4ab7009bf0629fd11982d4c2aa83964cf244cffba7347ecd39019a9e38c4564` |
 | llvm-mingw-20261117 | llvm-mingw-20261117-ucrt-ubuntu-22.04-x86_64.tar.xz | <https://github.com/mstorsjo/llvm-mingw/releases/download/20261117/llvm-mingw-20261117-ucrt-ubuntu-22.04-x86_64.tar.xz> | `e7a15a49a2ea95e9f3d8a9d0cfabe5052a4b10fb4777cc54de5a8c27b64bb701` |
+| llvm-mingw-20261202 | llvm-mingw-20261202-ucrt-ubuntu-22.04-x86_64.tar.xz | <https://github.com/mstorsjo/llvm-mingw/releases/download/20261202/llvm-mingw-20261202-ucrt-ubuntu-22.04-x86_64.tar.xz> | `a6e2251b0e80035795726afe6b8f5be7c095826ff28434188ce18c4b82f0802b` |
 | mingw-w64-headers-14.0.0 | d3d12.h | <https://raw.githubusercontent.com/mingw-w64/mingw-w64/v14.0.0/mingw-w64-headers/include/d3d12.h> | `b61aa7cad7c32ac5daec56d0e82286dcd6f8d7ecdac85665a98b1c8684b22253` |
 | mingw-w64-headers-14.0.0 | d3d12video.h | <https://raw.githubusercontent.com/mingw-w64/mingw-w64/v14.0.0/mingw-w64-headers/include/d3d12video.h> | `59083942d46ec52397cc27ce2d5b199fc847f947a4c340fbae4b641f2da58621` |
 | openssl-4.0.4 | openssl-4.0.4.tar.gz | <https://github.com/openssl/openssl/releases/download/openssl-4.0.4/openssl-4.0.4.tar.gz> | `88224ea8adb1e1802465e2c9095decc7ab8b44b55b9bcf734745bfc2acfa4cd2` |
