@@ -124,6 +124,7 @@ Unmodified files, under their original names.
 | ffmpeg-9.1 | ffmpeg-9.1.tar.bz2 | <https://ffmpeg.org/releases/ffmpeg-9.1.tar.bz2> | `1ba978f21a9cdf3506a98afb6b410f62c42a7225b08952ff437204156dfe7bef` |
 | ffmpeg-beatdetect-1.5.0 | af_beatdetect.c | <https://forgejo.phillippepelzer.me/FiLL/ffmpeg-beatdetect/src/tag/v1.5.0/src/af_beatdetect.c> | `2df9d40ff14a21fe2a978135fb6a6bccb6bbb2bea60543aec7ee13badea9fb08` |
 | ffmpeg-beatdetect-1.6.0 | af_beatdetect.c | <https://forgejo.phillippepelzer.me/FiLL/ffmpeg-beatdetect/src/tag/v1.6.0/src/af_beatdetect.c> | `a36bd4edfb13261552cbe8f4d62e7c71488066a8573fbae4c635db736a1a266d` |
+| ffmpeg-beatdetect-1.7.0 | af_beatdetect.c | <https://forgejo.phillippepelzer.me/FiLL/ffmpeg-beatdetect/src/tag/v1.7.0/src/af_beatdetect.c> | `4397a4da8ee8acc7bb5033f10d337eb099fd990457195c5b4f07b95923c5ab75` |
 | ffmpeg-keydetect-1.6.0 | af_keydetect.c | <https://forgejo.phillippepelzer.me/FiLL/ffmpeg-keydetect/src/tag/v1.6.0/src/af_keydetect.c> | `c845ef45071f2e1a9df8d6aa9ebdff43da8d0675c05a6e73ecc2f4188f015fb5` |
 | ffmpeg-stemsplit-2.0.2 | af_stemsplit.c | <https://forgejo.phillippepelzer.me/FiLL/ffmpeg-stemsplit/src/tag/v2.0.2> | `3b16213becfdd3a37ba3175bdba71567f5bf4406e682eee079920ff58fd570d7` |
 | ffmpeg-stemsplit-2.0.2 | ffmpeg-stemsplit-71f9dbb.tar.gz | <https://forgejo.phillippepelzer.me/FiLL/ffmpeg-stemsplit/src/tag/v2.0.2> | `d5625c3ee9e5ee711e719d6078a06d1cbf8f8e337453652e2f725cd2d0e764db` |
