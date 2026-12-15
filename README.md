@@ -21,6 +21,7 @@ How a new version gets here: `tools/mirror-sources/README.md` in the NoMercy FFm
 | ffnvcodec-13.0.19.1 | <https://github.com/FFmpeg/nv-codec-headers.git> | `88fee5c37318` | `45355cd475c55a8cb23d858fdddccf03fee616d9e260f1296924f8994537cb1c` |
 | fontconfig-2.18.4 | <https://github.com/NoMercy-CI-Mirrors/fontconfig.git> | `fbe1d59967aa` | `659200e6fc725d70a32889f0a7330bdfc8967c100e16c8446af1be10c201231e` |
 | frei0r-3.7.1 | <https://github.com/dyne/frei0r.git> | `6156f2ed78d7` | `e024b4f7bab2bb168f60fe466e18086b8e18b2b609ef46e3433bdba490f9bd85` |
+| frei0r-3.9.1 | <https://github.com/dyne/frei0r.git> | `ae2957025c23` | `119ee850340355c6725c09c041d36b69fa7e48bd591f4ed9d855267810bb9ca4` |
 | gdk-pixbuf-2.44.8 | <https://github.com/NoMercy-CI-Mirrors/gdk-pixbuf.git> | `0bd66153abb6` | `4000b5ddda59711b452a7ebc00e085783292571b4fc11376d96f207c1cb9afc2` |
 | gdk-pixbuf-2.44.8-darwin | <https://github.com/NoMercy-CI-Mirrors/gdk-pixbuf.git> | `0bd66153abb6` | `9c407533bffd631910237e2a31de20261f10d184e29791a82e12d6cb343cac94` |
 | glib-2.90.2 | <https://github.com/NoMercy-CI-Mirrors/glib.git> | `ba72ed0b1887` | `80e79c7104bc00bc615c06978134891ac24fd6be6cc6c655639794afc7d3ecaf` |
@@ -41,6 +42,7 @@ How a new version gets here: `tools/mirror-sources/README.md` in the NoMercy FFm
 | libdvdnav-7.0.0 | <https://github.com/NoMercy-CI-Mirrors/libdvdnav.git> | `38238caf599d` | `e85119a448d53d121b82dbaae3c20677a196b766c65be3b2296b14fc17a75b6d` |
 | libdvdread-7.1.1 | <https://github.com/NoMercy-CI-Mirrors/libdvdread.git> | `8e43bfea6cc7` | `9f225be8e71dad49a6ddbadc8bc0cb1df97088880af129d0f1b665d4a9dafe16` |
 | libgcrypt-1.12.4 | <https://github.com/gpg/libgcrypt.git> | `9a53b01742be` | `1723e3929c042d7ab2f99c24a3a6f5efee0cc52532fe8f6fe1b92ebf17d65b6e` |
+| libgcrypt-1.12.5 | <https://github.com/gpg/libgcrypt.git> | `d0aa72e24911` | `5217524bf0c05f3cca5bf0b7fd29157282a6146fe7ae4bfd6b8ba182744785a3` |
 | libgpg-error-1.62 | <https://github.com/gpg/libgpg-error.git> | `af08f307e6d1` | `6a7dac1f80990732ef2150eadfd72b55f63420ac4307493b79b8f39641912726` |
 | libjpeg-turbo-3.2.1 | <https://github.com/libjpeg-turbo/libjpeg-turbo.git> | `7b4993786d85` | `cb507bf7a519a1503bb0e3b6d7258409c05b7b2513eb4a4f15e41a502c064f72` |
 | libjxl-0.13.0 | <https://github.com/libjxl/libjxl.git> | `5a7da8344721` | `f1dbe291d60c022dad0f37e0dfbfd8ac53b240ea42405935f92712a16a6a653f` |
@@ -89,6 +91,8 @@ How a new version gets here: `tools/mirror-sources/README.md` in the NoMercy FFm
 | pango-1.58.3-darwin | <https://github.com/NoMercy-CI-Mirrors/pango.git> | `61c582cf16f8` | `8443c529422b094df73f291c0455608b6bfc9999e4e492766d017930e1f94e8b` |
 | pcre2-10.49 | <https://github.com/PCRE2Project/pcre2.git> | `6f9d7c137326` | `c957836f27db18fabdf0b9179f181407cfb955808c3d4f32c8e5e3b6a3ddd5af` |
 | pcre2-10.49-darwin | <https://github.com/PCRE2Project/pcre2.git> | `6f9d7c137326` | `b6cb4b37a9184202dc365eea3b3f73a1d0e80b8539086450d705d93a7881b08d` |
+| pcre2-10.50 | <https://github.com/PCRE2Project/pcre2.git> | `0553d50c83f3` | `ac1ed42791f39f209b955f5773ffe638cbf72680db8cde370bae531b20f5dd9e` |
+| pcre2-10.50-darwin | <https://github.com/PCRE2Project/pcre2.git> | `0553d50c83f3` | `7c61485dd48eee09caaa8c497a2765217107f0c704cabed5164e1fd13733deaf` |
 | pixman-0.46.4 | <https://github.com/NoMercy-CI-Mirrors/pixman.git> | `9cc163c9da0f` | `a69fe612f71e1d1af2d87b04b09a3ff4490706ec7e67e69bbef6b8f7baf45877` |
 | pixman-0.46.4-darwin | <https://github.com/NoMercy-CI-Mirrors/pixman.git> | `9cc163c9da0f` | `50bf977a728d5555230635675e30cbb7d80adcab89544546c681fb70323b7053` |
 | pulseaudio-17.0 | <https://github.com/NoMercy-CI-Mirrors/pulseaudio.git> | `1f020889c9aa` | `0aa8d832af591053c607b6cb8a24d70dd2eaf1f19a670927770b466250b42632` |
@@ -102,6 +106,7 @@ How a new version gets here: `tools/mirror-sources/README.md` in the NoMercy FFm
 | twolame-0.4.0 | <https://github.com/njh/twolame.git> | `bec406999647` | `036a87e3ba14e06790eee1036be427bc294839c53dfe3090ca474e54390b4d10` |
 | vulkan-headers-1.4.369 | <https://github.com/KhronosGroup/Vulkan-Headers.git> | `d277a0a3cda9` | `52f17fcae9f1db668bd45318e10c59c181365809da8d8cc7cca67381ffa81885` |
 | vulkan-headers-1.4.370 | <https://github.com/KhronosGroup/Vulkan-Headers.git> | `ca4ece439712` | `9bda11840c629608387b9fd544b199557411a11282467013bd2bdc3d1b966ef1` |
+| vulkan-headers-1.4.371 | <https://github.com/KhronosGroup/Vulkan-Headers.git> | `27673755cc88` | `52641f51164f7588b64a65a7bd1eda98d5743fe01f9b4c64b7641378ac5ac115` |
 | whisper.cpp-1.9.6 | <https://github.com/ggml-org/whisper.cpp.git> | `96ec4d9823e9` | `7d180f0a20b085de4a39394441c8dee10bc68df648240576e424106f92b9fdea` |
 | x264-stable-b35605ace3dd | <https://github.com/NoMercy-CI-Mirrors/x264.git> | `b35605ace3dd` | `c0302bebe128cc7c8db5b81918372e8192f7c6828e6a59689f5a8239885e5591` |
 | x265-4.2 | <https://github.com/NoMercy-CI-Mirrors/x265_git.git> | `e444744c0397` | `ad0786df9f8bb04db0a619a4dca63974ad5c3354d51ce218e2b228b17537b977` |
@@ -125,7 +130,9 @@ Unmodified files, under their original names.
 | ffmpeg-beatdetect-1.5.0 | af_beatdetect.c | <https://forgejo.phillippepelzer.me/FiLL/ffmpeg-beatdetect/src/tag/v1.5.0/src/af_beatdetect.c> | `2df9d40ff14a21fe2a978135fb6a6bccb6bbb2bea60543aec7ee13badea9fb08` |
 | ffmpeg-beatdetect-1.6.0 | af_beatdetect.c | <https://forgejo.phillippepelzer.me/FiLL/ffmpeg-beatdetect/src/tag/v1.6.0/src/af_beatdetect.c> | `a36bd4edfb13261552cbe8f4d62e7c71488066a8573fbae4c635db736a1a266d` |
 | ffmpeg-beatdetect-1.7.0 | af_beatdetect.c | <https://forgejo.phillippepelzer.me/FiLL/ffmpeg-beatdetect/src/tag/v1.7.0/src/af_beatdetect.c> | `4397a4da8ee8acc7bb5033f10d337eb099fd990457195c5b4f07b95923c5ab75` |
+| ffmpeg-beatdetect-1.9.0 | af_beatdetect.c | <https://forgejo.phillippepelzer.me/FiLL/ffmpeg-beatdetect/src/tag/v1.9.0/src/af_beatdetect.c> | `d3738328277fa907c2277e4857abdf5abdd2f343a381050e8204e1d07270df44` |
 | ffmpeg-keydetect-1.6.0 | af_keydetect.c | <https://forgejo.phillippepelzer.me/FiLL/ffmpeg-keydetect/src/tag/v1.6.0/src/af_keydetect.c> | `c845ef45071f2e1a9df8d6aa9ebdff43da8d0675c05a6e73ecc2f4188f015fb5` |
+| ffmpeg-keydetect-1.8.1 | af_keydetect.c | <https://forgejo.phillippepelzer.me/FiLL/ffmpeg-keydetect/src/tag/v1.8.1/src/af_keydetect.c> | `349fda22fe4065804f9df2c95425a240353b765519365d3f4ed4578c642147e3` |
 | ffmpeg-stemsplit-2.0.2 | af_stemsplit.c | <https://forgejo.phillippepelzer.me/FiLL/ffmpeg-stemsplit/src/tag/v2.0.2> | `3b16213becfdd3a37ba3175bdba71567f5bf4406e682eee079920ff58fd570d7` |
 | ffmpeg-stemsplit-2.0.2 | ffmpeg-stemsplit-71f9dbb.tar.gz | <https://forgejo.phillippepelzer.me/FiLL/ffmpeg-stemsplit/src/tag/v2.0.2> | `d5625c3ee9e5ee711e719d6078a06d1cbf8f8e337453652e2f725cd2d0e764db` |
 | fftw-3.3.11 | fftw-3.3.11.tar.gz | <http://www.fftw.org/fftw-3.3.11.tar.gz> | `5630c24cdeb33b131612f7eb4b1a9934234754f9f388ff8617458d0be6f239a1` |
